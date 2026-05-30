@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CC&amp;A StratEx | Nuestra Experiencia</title>
+<meta content="Nuestra Experiencia de CC&amp;A StratEx: trayectoria internacional, respaldo institucional y material descargable para propuestas y presentaciones." name="description"/>
+<link href="https://www.coachcca.com/nuestra-experiencia.html" rel="canonical"/>
+<link href="assets/logo_stacked.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<meta content="CC&amp;A StratEx | Nuestra Experiencia" property="og:title"/>
+<meta content="Experiencia internacional, clientes de largo plazo y documentos ejecutivos descargables." property="og:description"/>
+<meta content="https://www.coachcca.com/nuestra-experiencia.html" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="https://www.coachcca.com/assets/logos-clientes-fondo-blanco-real.png" property="og:image"/>
+<meta content="#f3efe9" name="theme-color"/>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+    body.experience-page {
+      background:
+        radial-gradient(circle at top right, rgba(156,32,7,.08), transparent 26%),
+        linear-gradient(180deg, #f7f3ef 0%, #f1ece8 100%);
+    }
+    .experience-page .hero {
+      min-height: 60vh;
+      background:
+        radial-gradient(circle at 85% 15%, rgba(156,32,7,.18), transparent 18%),
+        linear-gradient(180deg, #f7f2ed 0%, #efe7e1 100%);
+      overflow: hidden;
+    }
+    .experience-page .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(120deg, rgba(255,255,255,.75), rgba(255,255,255,0) 42%),
+        radial-gradient(circle at 78% 22%, rgba(48,39,44,.11), transparent 24%);
+      pointer-events: none;
+    }
+    .experience-page .hero .hero-overlay {
+      background:
+        linear-gradient(90deg, rgba(255,255,255,.72) 0%, rgba(255,255,255,.38) 34%, rgba(255,255,255,0) 100%) !important;
+    }
+    .experience-page .hero .eyebrow {
+      background: rgba(255,255,255,.74);
+      border-color: rgba(143,37,31,.16);
+    }
+    .experience-page .hero .btn-secondary {
+      border-color: rgba(25,23,27,.14);
+      color: var(--dark);
+      background: rgba(255,255,255,.72);
+    }
+    .experience-page .hero .btn-secondary:hover {
+      background: rgba(255,255,255,.92);
+    }
+    .experience-page .hero .hero-inner {
+      position: relative;
+      z-index: 1;
+    }
+    .experience-page .hero-copy {
+      color: var(--dark);
+      max-width: 640px;
+      padding-right: 10px;
+    }
+    .experience-page .hero-copy h1 {
+      max-width: 10ch;
+      font-size: clamp(2.8rem, 5.1vw, 4.9rem);
+      line-height: .94;
+      letter-spacing: -.05em;
+      color: var(--dark);
+      text-shadow: 0 1px 0 rgba(255,255,255,.35);
+    }
+    .experience-page .section h2 {
+      font-size: clamp(2rem, 4.2vw, 4rem);
+      line-height: .96;
+      letter-spacing: -.05em;
+    }
+    .experience-page .hero-copy p {
+      max-width: 58ch;
+      color: rgba(25,23,27,.78);
+      font-size: 1.03rem;
+    }
+    .experience-page .hero-side {
+      display: grid;
+      gap: 18px;
+      align-self: end;
+      width: min(480px, 100%);
+    }
+    .experience-hero-visual {
+      background: rgba(255,255,255,.92);
+      border: 1px solid rgba(48,39,44,.08);
+      border-radius: 30px;
+      box-shadow: 0 22px 60px rgba(27,20,24,.08);
+      padding: 16px;
+      overflow: hidden;
+    }
+    .experience-hero-visual img {
+      width: 100%;
+      display: block;
+      border-radius: 22px;
+      border: 1px solid rgba(48,39,44,.08);
+      background: #fff;
+    }
+    .experience-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .experience-mini-stat {
+      background: rgba(255,255,255,.86);
+      border: 1px solid rgba(48,39,44,.08);
+      border-radius: 24px;
+      box-shadow: 0 18px 42px rgba(27,20,24,.06);
+      padding: 18px 16px;
+    }
+    .experience-mini-stat strong {
+      display: block;
+      font-size: 2rem;
+      line-height: .95;
+      letter-spacing: -.05em;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .experience-mini-stat span {
+      display: block;
+      font-size: .95rem;
+      line-height: 1.45;
+      color: rgba(25,23,27,.78);
+      font-weight: 700;
+    }
+
+    .experience-shell {
+      display: grid;
+      gap: 24px;
+    }
+    .experience-grid-fixed {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+    .experience-note-card,
+    .experience-visual-card,
+    .experience-logo-shell,
+    .experience-download-card,
+    .experience-sector-card,
+    .experience-card {
+      background: rgba(255,255,255,.78);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(48,39,44,.08);
+      border-radius: 28px;
+      box-shadow: 0 22px 60px rgba(27,20,24,.08);
+    }
+    .experience-note-card {
+      padding: 34px;
+    }
+    .experience-note-card ul {
+      margin: 24px 0 0;
+      padding-left: 22px;
+      color: var(--ink);
+    }
+    .experience-note-card li + li {
+      margin-top: 14px;
+    }
+    .experience-visual-card {
+      padding: 18px;
+      background: linear-gradient(180deg, rgba(255,255,255,.95), rgba(244,238,232,.98));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .experience-visual-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 22px;
+      border: 1px solid rgba(48,39,44,.06);
+    }
+    .experience-dark {
+      background: linear-gradient(180deg, #ffffff 0%, #f5f0eb 100%);
+      color: var(--dark);
+      border-top: 1px solid rgba(48,39,44,.06);
+      border-bottom: 1px solid rgba(48,39,44,.06);
+    }
+    .experience-dark p {
+      color: rgba(25,23,27,.72);
+    }
+    .experience-dark .on-dark {
+      border-color: rgba(143,37,31,.16);
+      color: var(--accent);
+      background: rgba(255,255,255,.88);
+    }
+    .experience-logo-shell {
+      padding: 22px;
+      background: #ffffff;
+      border: 1px solid rgba(48,39,44,.08);
+    }
+    .experience-logo-shell img {
+      width: 100%;
+      border-radius: 22px;
+      display: block;
+      background: #ffffff;
+      padding: 14px;
+      box-shadow: none;
+      border: 1px solid rgba(48,39,44,.08);
+      filter: none;
+    }
+    .experience-page #descargas .section-head {
+      max-width: 980px;
+    }
+    .experience-page #descargas .section-head p {
+      max-width: 66ch;
+    }
+    .experience-section-head {
+      max-width: 840px;
+      margin-bottom: 28px;
+    }
+    .experience-section-head p {
+      max-width: 70ch;
+    }
+    .experience-sector-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 18px;
+    }
+    .experience-sector-card {
+      padding: 24px;
+    }
+    .experience-sector-card h3 {
+      margin: 0 0 12px;
+      font-size: 1.1rem;
+    }
+    .experience-sector-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+    .experience-tools {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 16px;
+      align-items: end;
+      margin-top: 18px;
+    }
+    .experience-tools input {
+      width: 100%;
+      padding: 16px 18px;
+      border-radius: 16px;
+      border: 1px solid rgba(48,39,44,.12);
+      background: rgba(255,255,255,.9);
+      font: inherit;
+      color: var(--ink);
+    }
+    .experience-filters {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .experience-filter-btn {
+      border: 1px solid rgba(48,39,44,.14);
+      background: rgba(255,255,255,.85);
+      color: var(--ink);
+      padding: 12px 16px;
+      border-radius: 999px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .2s ease;
+    }
+    .experience-filter-btn:hover,
+    .experience-filter-btn.is-active {
+      background: var(--dark);
+      color: #fff;
+      border-color: var(--dark);
+    }
+    .experience-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .experience-card {
+      padding: 24px;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .experience-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 26px 64px rgba(27,20,24,.12);
+    }
+    .experience-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+      line-height: 1.25;
+    }
+    .experience-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+    .experience-card .experience-meta {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .experience-tag,
+    .download-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .03em;
+      margin-bottom: 16px;
+    }
+    .experience-tag {
+      background: rgba(156,32,7,.10);
+      color: var(--accent);
+    }
+    .download-chip {
+      background: rgba(201,91,35,.12);
+      color: var(--accent);
+    }
+    .is-hidden {
+      display: none !important;
+    }
+    .experience-downloads-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .experience-download-card {
+      padding: 24px;
+      display: block;
+      color: inherit;
+      text-decoration: none;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .experience-download-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 26px 64px rgba(27,20,24,.12);
+    }
+    .experience-download-card h3 {
+      margin: 0 0 12px;
+      font-size: 1.05rem;
+      line-height: 1.3;
+    }
+    .experience-download-card p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+    .experience-download-card strong {
+      color: var(--accent);
+    }
+    .experience-footer-band {
+      background: linear-gradient(180deg, #30272c 0%, #1f181d 100%);
+      color: #fff;
+      border-top: 1px solid rgba(255,255,255,.08);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .experience-footer-band p {
+      color: rgba(255,255,255,.8);
+    }
+    .experience-footer-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      align-items: center;
+    }
+    .experience-page .site-nav a.is-current {
+      color: var(--accent);
+    }
+    .experience-page .mobile-nav a.is-current {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    @media (max-width: 1120px) {
+      .experience-grid-fixed,
+      .experience-sector-grid,
+      .experience-cards-grid,
+      .experience-downloads-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .experience-downloads-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .experience-tools {
+        grid-template-columns: 1fr;
+      }
+      .experience-filters {
+        justify-content: flex-start;
+      }
+    }
+    @media (max-width: 900px) {
+      .experience-grid-fixed,
+      .experience-sector-grid,
+      .experience-cards-grid,
+      .experience-downloads-grid,
+      .experience-stats-grid {
+        grid-template-columns: 1fr;
+      }
+      .experience-page .hero-copy h1 {
+        max-width: 12ch;
+      }
+    }
+    @media (max-width: 700px) {
+      .experience-note-card,
+      .experience-sector-card,
+      .experience-card,
+      .experience-download-card {
+        padding: 22px;
+      }
+      .experience-visual-card {
+        padding: 12px;
+      }
+      .experience-page .hero {
+        min-height: auto;
+      }
+      .experience-footer-actions,
+      .experience-filters {
+        width: 100%;
+      }
+      .experience-footer-actions .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body class="experience-page">
+<div class="site-shell">
+<header class="site-header" id="top">
+<div class="container header-inner">
+<a aria-label="CC&amp;A StratEx" class="brand" href="index.html#top">
+<img alt="CC&amp;A StratEx" src="assets/logo_horizontal.png"/>
+</a>
+<button aria-expanded="false" aria-label="Abrir menú" class="menu-toggle">Menú</button>
+<nav class="site-nav">
+      <div class="nav-item nav-dropdown">
+        <a class="nav-link" href="index.html#top">Inicio</a>
+        <div class="nav-submenu" aria-label="Submenú Inicio">
+          <a href="index.html#quienes">Quiénes somos</a>
+          <a href="index.html#hacemos">Qué hacemos</a>
+          <a href="index.html#metodo">Cómo lo hacemos</a>
+          <a href="index.html#impacto">Impacto</a>
+        </div>
+      </div>
+      <a href="index.html#servicios-rapidos">Servicios rápidos</a>
+      <a href="sprint-pace-30.html">Sprint PACE 30</a>
+      <a href="programa-integridad.html">Integridad</a>
+      <a class="is-current" href="nuestra-experiencia.html">Experiencia</a>
+      <a href="diagnostico.html">Diagnóstico</a>
+<a href="descargas/index.html">Descargas</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+<a class="btn btn-primary header-cta" href="diagnostico.html">Solicitar diagnóstico</a>
+</div>
+<div class="mobile-nav">
+    <a class="mobile-main" href="index.html#top">Inicio</a>
+    <a class="mobile-sub" href="index.html#quienes">Quiénes somos</a>
+    <a class="mobile-sub" href="index.html#hacemos">Qué hacemos</a>
+    <a class="mobile-sub" href="index.html#metodo">Cómo lo hacemos</a>
+    <a class="mobile-sub" href="index.html#impacto">Impacto</a>
+    <a href="index.html#servicios-rapidos">Servicios rápidos</a>
+    <a href="sprint-pace-30.html">Sprint PACE 30</a>
+    <a href="programa-integridad.html">Integridad</a>
+    <a href="nuestra-experiencia.html">Experiencia</a>
+      <a href="diagnostico.html">Diagnóstico</a>
+<a href="descargas/index.html">Descargas</a>
+    <a href="index.html#contacto">Contacto</a>
+  </div>
+</header>
+<main>
+<section class="hero">
+<div class="hero-overlay" style="background: transparent;"></div>
+<div class="hero-glow hero-glow-a"></div>
+<div class="hero-glow hero-glow-b"></div>
+<div class="container hero-inner">
+<div class="hero-copy reveal-up">
+<span class="eyebrow">Nuestra Experiencia</span>
+<h1>Experiencia real para respaldar propuestas, decisiones y ejecución.</h1>
+<p>CC&amp;A StratEx combina advisory ejecutivo, control de gestión, planificación, modernización y acompañamiento a la implementación. Aquí se concentra la trayectoria internacional de la firma y un acceso directo a documentos listos para revisar, compartir y descargar.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#experiencias">Ver experiencia internacional</a>
+<a class="btn btn-secondary" href="#descargas">Descargar documentos</a>
+</div>
+</div>
+<div class="hero-side reveal-up" data-parallax="" data-speed="0.08">
+<article aria-label="Indicador de permanencia de clientes" class="experience-hero-visual">
+<img alt="El 70% de nuestros clientes lleva más de 10 años trabajando con nosotros" src="assets/experiencia-clientes-legible.png"/>
+</article>
+<div aria-label="Indicadores de trayectoria internacional" class="experience-stats-grid">
+<article class="experience-mini-stat">
+<strong>650+</strong>
+<span>Clientes satisfechos</span>
+</article>
+<article class="experience-mini-stat">
+<strong>850+</strong>
+<span>Proyectos internacionales</span>
+</article>
+<article class="experience-mini-stat">
+<strong>55+</strong>
+<span>Países</span>
+</article>
+</div>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container experience-shell">
+<div class="experience-grid-fixed">
+<article class="experience-note-card reveal-up">
+<span class="eyebrow">Relación de largo plazo</span>
+<h2>Confianza sostenida y permanencia comercial.</h2>
+<p>La experiencia no solo se mide por cantidad de proyectos. También se mide por permanencia, recompra, confianza y continuidad en el tiempo. El material compartido muestra una relación sostenida con clientes de América Latina, Europa y Asia.</p>
+<ul>
+<li>Clientes públicos, multilaterales y corporativos.</li>
+<li>Experiencia aplicada en contextos complejos y multisectoriales.</li>
+<li>Capacidad para pasar de diagnóstico a implementación.</li>
+</ul>
+</article>
+<article aria-label="Sesión de trabajo estratégico" class="experience-visual-card reveal-up">
+<img alt="Sesión de trabajo estratégico y análisis ejecutivo" src="assets/experiencia-visual-secundaria.jpg"/>
+</article>
+</div>
+</div>
+</section>
+<section class="section experience-dark">
+<div class="container">
+<div class="section-head reveal-up">
+<span class="eyebrow on-dark">Cobertura internacional</span>
+<h2>Organismos, gobiernos y empresas con los que CC&amp;A ha trabajado.</h2>
+<p>La muestra visual resume parte del recorrido de CC&amp;A en organismos multilaterales, cooperación internacional, gobiernos y sector privado, de forma directa y fácil de revisar.</p>
+</div>
+<div class="experience-logo-shell reveal-up">
+<img alt="Mosaico de organismos y marcas vinculadas a la experiencia histórica de CC&amp;A StratEx" src="assets/logos-clientes-fondo-blanco-real.png"/>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="section-head reveal-up">
+<span class="eyebrow">Sectores de intervención</span>
+<h2>Experiencia que cruza estrategia, sector público, infraestructura y transformación.</h2>
+<p>La práctica combina advisory ejecutivo, control de gestión, planificación estratégica, gobierno corporativo, infraestructura, desarrollo territorial, energía, justicia y modernización institucional.</p>
+</div>
+<div class="experience-sector-grid">
+<article class="experience-sector-card reveal-up">
+<h3>Sector público y reforma institucional</h3>
+<p>Planificación estratégica, modernización, diseño institucional, indicadores, control y fortalecimiento de capacidades.</p>
+</article>
+<article class="experience-sector-card reveal-up">
+<h3>Infraestructura, logística y territorio</h3>
+<p>Puertos, corredores, redes viales, desarrollo urbano, conectividad y análisis territorial.</p>
+</article>
+<article class="experience-sector-card reveal-up">
+<h3>Empresas, crecimiento y ejecución</h3>
+<p>Ordenamiento estratégico, mejora de gestión, ejecución disciplinada y soporte a decisiones de inversión.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section section-soft" id="experiencias">
+<div class="container">
+<div class="section-head reveal-up">
+<span class="eyebrow">Experiencia internacional seleccionada</span>
+<h2>Referencias visibles para fortalecer la propuesta comercial.</h2>
+<p>Selección de experiencias que muestran amplitud sectorial, cobertura geográfica y capacidad para operar en entornos públicos, multilaterales e institucionales.</p>
+</div>
+<div class="experience-tools reveal-up">
+<label>
+<input aria-label="Buscar experiencias" id="searchExperiences" placeholder="Buscar por país, institución o foco de trabajo" type="search"/>
+</label>
+<div aria-label="Filtrar experiencias" class="experience-filters">
+<button class="experience-filter-btn is-active" data-filter="all" type="button">Todas</button>
+<button class="experience-filter-btn" data-filter="multilateral" type="button">Multilateral</button>
+<button class="experience-filter-btn" data-filter="publico" type="button">Público</button>
+<button class="experience-filter-btn" data-filter="infraestructura" type="button">Infraestructura</button>
+<button class="experience-filter-btn" data-filter="privado" type="button">Privado</button>
+</div>
+</div>
+<div class="experience-cards-grid" id="experienceCards">
+<article class="experience-card reveal-up" data-category="multilateral" data-search="sector multilateral banco mundial / guatemala guatemala reforma y fortalecimiento institucional en entidades públicas, con foco en gestión, procesos y capacidad de ejecución.">
+<span class="experience-tag">Sector multilateral</span>
+<h3>Banco Mundial / Guatemala</h3>
+<p class="experience-meta">Guatemala</p>
+<p>Reforma y fortalecimiento institucional en entidades públicas, con foco en gestión, procesos y capacidad de ejecución.</p>
+</article>
+<article class="experience-card reveal-up" data-category="infraestructura multilateral" data-search="transporte regional bcie centroamérica evaluación del sistema ferroviario y análisis de conectividad e integración regional.">
+<span class="experience-tag">Transporte regional</span>
+<h3>BCIE</h3>
+<p class="experience-meta">Centroamérica</p>
+<p>Evaluación del sistema ferroviario y análisis de conectividad e integración regional.</p>
+</article>
+<article class="experience-card reveal-up" data-category="multilateral" data-search="naciones unidas cepal américa latina cooperación en marcos de desarrollo, análisis estratégico y soporte a políticas públicas.">
+<span class="experience-tag">Naciones Unidas</span>
+<h3>CEPAL</h3>
+<p class="experience-meta">América Latina</p>
+<p>Cooperación en marcos de desarrollo, análisis estratégico y soporte a políticas públicas.</p>
+</article>
+<article class="experience-card reveal-up" data-category="multilateral" data-search="gobernanza regional oea américas apoyo metodológico y de gestión en iniciativas de fortalecimiento institucional y articulación regional.">
+<span class="experience-tag">Gobernanza regional</span>
+<h3>OEA</h3>
+<p class="experience-meta">Américas</p>
+<p>Apoyo metodológico y de gestión en iniciativas de fortalecimiento institucional y articulación regional.</p>
+</article>
+<article class="experience-card reveal-up" data-category="multilateral" data-search="refugio y cooperación unhcr internacional participación en iniciativas de gestión y coordinación vinculadas a intervención internacional.">
+<span class="experience-tag">Refugio y cooperación</span>
+<h3>UNHCR</h3>
+<p class="experience-meta">Internacional</p>
+<p>Participación en iniciativas de gestión y coordinación vinculadas a intervención internacional.</p>
+</article>
+<article class="experience-card reveal-up" data-category="multilateral" data-search="cooperación internacional unión europea europa / américa latina experiencia vinculada a programas y proyectos con estándares multilaterales y trazabilidad de ejecución.">
+<span class="experience-tag">Cooperación internacional</span>
+<h3>Unión Europea</h3>
+<p class="experience-meta">Europa / América Latina</p>
+<p>Experiencia vinculada a programas y proyectos con estándares multilaterales y trazabilidad de ejecución.</p>
+</article>
+<article class="experience-card reveal-up" data-category="publico" data-search="gobierno central gobierno de chile chile asesoría y apoyo en materias de gestión, planificación, control y modernización institucional.">
+<span class="experience-tag">Gobierno central</span>
+<h3>Gobierno de Chile</h3>
+<p class="experience-meta">Chile</p>
+<p>Asesoría y apoyo en materias de gestión, planificación, control y modernización institucional.</p>
+</article>
+<article class="experience-card reveal-up" data-category="multilateral" data-search="alta complejidad usaid / apap / suny cid afganistán diseño e implementación de indicadores y métricas para control administrativo, financiero y presupuestario, junto con planificación estratégica y reforma institucional.">
+<span class="experience-tag">Alta complejidad</span>
+<h3>USAID / APAP / SUNY CID</h3>
+<p class="experience-meta">Afganistán</p>
+<p>Diseño e implementación de indicadores y métricas para control administrativo, financiero y presupuestario, junto con planificación estratégica y reforma institucional.</p>
+</article>
+<article class="experience-card reveal-up" data-category="infraestructura multilateral" data-search="infraestructura regional bid / integración y desarrollo de mesoamérica mesoamérica análisis y evaluación del estado e infraestructuras portuarias de la región.">
+<span class="experience-tag">Infraestructura regional</span>
+<h3>BID / Integración y Desarrollo de Mesoamérica</h3>
+<p class="experience-meta">Mesoamérica</p>
+<p>Análisis y evaluación del estado e infraestructuras portuarias de la región.</p>
+</article>
+<article class="experience-card reveal-up" data-category="publico" data-search="transformación pública ministerio de industria y comercio paraguay planificación estratégica y reforma de la gestión pública descentralizada con visión de cuadro de mando integral.">
+<span class="experience-tag">Transformación pública</span>
+<h3>Ministerio de Industria y Comercio</h3>
+<p class="experience-meta">Paraguay</p>
+<p>Planificación estratégica y reforma de la gestión pública descentralizada con visión de cuadro de mando integral.</p>
+</article>
+<article class="experience-card reveal-up" data-category="publico" data-search="seguridad y operaciones comando conjunto de las fuerzas armadas perú desarrollo de procesos, organización y métodos para mejorar capacidades de operaciones e inteligencia.">
+<span class="experience-tag">Seguridad y operaciones</span>
+<h3>Comando Conjunto de las Fuerzas Armadas</h3>
+<p class="experience-meta">Perú</p>
+<p>Desarrollo de procesos, organización y métodos para mejorar capacidades de operaciones e inteligencia.</p>
+</article>
+<article class="experience-card reveal-up" data-category="publico" data-search="gestión de crisis gobierno de chile / ministerio del interior chile diagnóstico del estado de reconstrucción asociado a la erupción del volcán chaitén.">
+<span class="experience-tag">Gestión de crisis</span>
+<h3>Gobierno de Chile / Ministerio del Interior</h3>
+<p class="experience-meta">Chile</p>
+<p>Diagnóstico del estado de reconstrucción asociado a la erupción del volcán Chaitén.</p>
+</article>
+<article class="experience-card reveal-up" data-category="publico" data-search="energía ministerio de ambiente, energía y telecomunicaciones costa rica diagnóstico institucional del sector energía.">
+<span class="experience-tag">Energía</span>
+<h3>Ministerio de Ambiente, Energía y Telecomunicaciones</h3>
+<p class="experience-meta">Costa Rica</p>
+<p>Diagnóstico institucional del sector energía.</p>
+</article>
+<article class="experience-card reveal-up" data-category="infraestructura publico" data-search="puertos mopt - división marítima portuaria costa rica factibilidad para el mejoramiento de terminales de transbordadores del golfo de nicoya.">
+<span class="experience-tag">Puertos</span>
+<h3>MOPT - División Marítima Portuaria</h3>
+<p class="experience-meta">Costa Rica</p>
+<p>Factibilidad para el mejoramiento de terminales de transbordadores del Golfo de Nicoya.</p>
+</article>
+<article class="experience-card reveal-up" data-category="infraestructura publico" data-search="desarrollo urbano ayuntamiento de mexicali méxico estudio de preinversión para el desarrollo urbano bosques del sol.">
+<span class="experience-tag">Desarrollo urbano</span>
+<h3>Ayuntamiento de Mexicali</h3>
+<p class="experience-meta">México</p>
+<p>Estudio de preinversión para el desarrollo urbano Bosques del Sol.</p>
+</article>
+<article class="experience-card reveal-up" data-category="publico" data-search="planificación institucional consejo de la magistratura bolivia desarrollo del plan estratégico institucional.">
+<span class="experience-tag">Planificación institucional</span>
+<h3>Consejo de la Magistratura</h3>
+<p class="experience-meta">Bolivia</p>
+<p>Desarrollo del plan estratégico institucional.</p>
+</article>
+<article class="experience-card reveal-up" data-category="multilateral publico" data-search="gobernanza pública tribunal constitucional plurinacional + cosude bolivia reformulación del plan estratégico institucional incorporando interculturalidad y género.">
+<span class="experience-tag">Gobernanza pública</span>
+<h3>Tribunal Constitucional Plurinacional + COSUDE</h3>
+<p class="experience-meta">Bolivia</p>
+<p>Reformulación del plan estratégico institucional incorporando interculturalidad y género.</p>
+</article>
+<article class="experience-card reveal-up" data-category="multilateral publico" data-search="reforma del estado usaid / suny cid somalia proyecto de reforma institucional del gobierno central en vivienda, salud, agricultura, finanzas y reconstrucción.">
+<span class="experience-tag">Reforma del Estado</span>
+<h3>USAID / SUNY CID</h3>
+<p class="experience-meta">Somalia</p>
+<p>Proyecto de reforma institucional del gobierno central en vivienda, salud, agricultura, finanzas y reconstrucción.</p>
+</article>
+<article class="experience-card reveal-up" data-category="multilateral" data-search="desarrollo económico bcie centroamérica evaluación de políticas de desarrollo para el microcrédito en el salvador, guatemala, nicaragua y honduras.">
+<span class="experience-tag">Desarrollo económico</span>
+<h3>BCIE</h3>
+<p class="experience-meta">Centroamérica</p>
+<p>Evaluación de políticas de desarrollo para el microcrédito en El Salvador, Guatemala, Nicaragua y Honduras.</p>
+</article>
+<article class="experience-card reveal-up" data-category="multilateral privado" data-search="inclusión productiva usaid estados unidos / costa rica / honduras / el salvador diseño del modelo integrado de inclusión social midis® y programas de responsabilidad social y negocios inclusivos.">
+<span class="experience-tag">Inclusión productiva</span>
+<h3>USAID</h3>
+<p class="experience-meta">Estados Unidos / Costa Rica / Honduras / El Salvador</p>
+<p>Diseño del modelo integrado de inclusión social MIDIS® y programas de responsabilidad social y negocios inclusivos.</p>
+</article>
+<article class="experience-card reveal-up" data-category="infraestructura publico" data-search="infraestructura portuaria gobierno de colombia / conpes colombia definición de zonas portuarias para el manejo del carbón.">
+<span class="experience-tag">Infraestructura portuaria</span>
+<h3>Gobierno de Colombia / CONPES</h3>
+<p class="experience-meta">Colombia</p>
+<p>Definición de zonas portuarias para el manejo del carbón.</p>
+</article>
+<article class="experience-card reveal-up" data-category="infraestructura publico" data-search="minería y logística upme – ministerio de minas y energía colombia plan de infraestructura de transporte y portuaria para el desarrollo minero.">
+<span class="experience-tag">Minería y logística</span>
+<h3>UPME – Ministerio de Minas y Energía</h3>
+<p class="experience-meta">Colombia</p>
+<p>Plan de infraestructura de transporte y portuaria para el desarrollo minero.</p>
+</article>
+<article class="experience-card reveal-up" data-category="publico" data-search="cumplimiento ministerio público de guatemala guatemala diseño de metodología para investigación criminal y mejora de planificación, control y seguimiento.">
+<span class="experience-tag">Cumplimiento</span>
+<h3>Ministerio Público de Guatemala</h3>
+<p class="experience-meta">Guatemala</p>
+<p>Diseño de metodología para investigación criminal y mejora de planificación, control y seguimiento.</p>
+</article>
+<article class="experience-card reveal-up" data-category="multilateral" data-search="telecomunicaciones minaet + programa de naciones unidas costa rica proceso de reconversión de sistemas de telecomunicaciones en cumplimiento del protocolo de montreal.">
+<span class="experience-tag">Telecomunicaciones</span>
+<h3>MINAET + Programa de Naciones Unidas</h3>
+<p class="experience-meta">Costa Rica</p>
+<p>Proceso de reconversión de sistemas de telecomunicaciones en cumplimiento del Protocolo de Montreal.</p>
+</article>
+<article class="experience-card reveal-up" data-category="infraestructura publico" data-search="logística territorial codesser chile levantamiento de brechas y hoja de ruta para el programa estratégico logístico mesoregional maule - los lagos.">
+<span class="experience-tag">Logística territorial</span>
+<h3>CODESSER</h3>
+<p class="experience-meta">Chile</p>
+<p>Levantamiento de brechas y hoja de ruta para el programa estratégico logístico mesoregional Maule - Los Lagos.</p>
+</article>
+<article class="experience-card reveal-up" data-category="privado" data-search="sector privado cotes ltda. bolivia diagnóstico integral institucional para cooperativa de telecomunicaciones.">
+<span class="experience-tag">Sector privado</span>
+<h3>COTES LTDA.</h3>
+<p class="experience-meta">Bolivia</p>
+<p>Diagnóstico integral institucional para cooperativa de telecomunicaciones.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section" id="descargas">
+<div class="container">
+<div class="section-head reveal-up">
+<span class="eyebrow">Documentos descargables</span>
+<h2>Descarga aquí los documentos de CC&amp;A StratEx.</h2>
+<p>Acceda a los brochures, al booklet institucional y al brochure corporativo A5 para revisarlos, compartirlos o bajarlos directamente desde esta página.</p>
+</div>
+<div class="experience-downloads-grid">
+<a class="experience-download-card reveal-up" download="" href="descargas/brochure-gobierno-municipios-cca.pdf">
+<span class="download-chip">PDF</span>
+<h3>Brochure Gobierno y Municipios</h3>
+<p>Descargue el brochure con foco en gobierno, municipios, control, gestión e inteligencia territorial.</p>
+<strong>Descargar</strong>
+</a>
+<a class="experience-download-card reveal-up" download="" href="descargas/triptico-cca-stratex.pdf">
+<span class="download-chip">PDF</span>
+<h3>Tríptico corporativo</h3>
+<p>Baje la versión breve de presentación institucional para revisión rápida o envío directo.</p>
+<strong>Descargar</strong>
+</a>
+<a class="experience-download-card reveal-up" download="" href="descargas/brochure-corporativo-a5-cca-stratex.pdf">
+<span class="download-chip">PDF</span>
+<h3>Brochure corporativo A5</h3>
+<p>Descargue la versión ejecutiva en formato A5, optimizada para presentación institucional, reuniones y envío digital.</p>
+<strong>Descargar</strong>
+</a>
+<a class="experience-download-card reveal-up" download="" href="descargas/cca-stratex-booklet.pdf">
+<span class="download-chip">PDF</span>
+<h3>CC&amp;A Booklet</h3>
+<p>Acceda al booklet corporativo con una visión más amplia de la firma, su enfoque y sus capacidades.</p>
+<strong>Descargar</strong>
+</a>
+<a class="experience-download-card reveal-up" download="" href="descargas/cca-stratex-perfil-propuestas.pdf">
+<span class="download-chip">PDF</span>
+<h3>Perfil corporativo para propuestas</h3>
+<p>Descargue la ficha ejecutiva de experiencia y capacidades para uso inmediato.</p>
+<strong>Descargar</strong>
+</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-grid">
+<div>
+<img alt="CC&amp;A StratEx" class="footer-logo" src="assets/logo_horizontal.png"/>
+<p>Strategy &amp; Execution para alinear dirección, ejecución y resultados.</p>
+</div>
+<div><h4>Navegación</h4>
+<a href="index.html#top">Inicio</a>
+<a href="index.html#servicios-rapidos">Servicios rápidos</a>
+<a href="sprint-pace-30.html">Sprint PACE 30</a>
+<a href="programa-integridad.html">Integridad</a>
+<a href="nuestra-experiencia.html">Experiencia</a>
+      <a href="diagnostico.html">Diagnóstico</a>
+<a href="descargas/index.html">Descargas</a>
+<a href="index.html#contacto">Contacto</a>
+</div>
+<div>
+<h4>Contacto</h4>
+<a href="mailto:info@coachcca.com">info@coachcca.com</a>
+<a href="https://wa.me/56957199052" rel="noreferrer" target="_blank">WhatsApp</a>
+<a href="https://www.linkedin.com/in/coachccastratex" rel="noreferrer" target="_blank">LinkedIn</a>
+<a href="https://www.facebook.com/profile.php?id=61589296644708" rel="noreferrer" target="_blank">Facebook</a>
+<a href="https://ferozo.email/?_task=login" rel="noreferrer" target="_blank">Correo corporativo</a>
+</div>
+<div>
+<h4>Dirección</h4>
+<p>Camino San Antonio 18<br/>Las Condes, Santiago de Chile</p>
+</div>
+</div>
+</footer>
+<a aria-label="WhatsApp" class="whatsapp-float" href="https://wa.me/56957199052" rel="noreferrer" target="_blank">
+<span class="dot"></span>
+      WhatsApp
+    </a>
+</div>
+<script src="script.js"></script>
+<script>
+    (function () {
+      const buttons = Array.from(document.querySelectorAll('.experience-filter-btn'));
+      const cards = Array.from(document.querySelectorAll('.experience-card'));
+      const searchInput = document.getElementById('searchExperiences');
+      let currentFilter = 'all';
+
+      function applyFilters() {
+        const query = (searchInput?.value || '').trim().toLowerCase();
+        cards.forEach((card) => {
+          const categories = card.dataset.category || '';
+          const searchable = card.dataset.search || '';
+          const matchesFilter = currentFilter === 'all' || categories.includes(currentFilter);
+          const matchesSearch = !query || searchable.includes(query);
+          card.classList.toggle('is-hidden', !(matchesFilter && matchesSearch));
+        });
+      }
+
+      buttons.forEach((button) => {
+        button.addEventListener('click', () => {
+          buttons.forEach((btn) => btn.classList.remove('is-active'));
+          button.classList.add('is-active');
+          currentFilter = button.dataset.filter;
+          applyFilters();
+        });
+      });
+
+      searchInput?.addEventListener('input', applyFilters);
+      applyFilters();
+    })();
+  </script>
+</body>
+</html>
